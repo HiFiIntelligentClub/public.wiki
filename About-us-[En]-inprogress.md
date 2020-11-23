@@ -6,7 +6,7 @@ FROM: [Dj studio audio output]
 TO: [Listener's amplifier] 
 Transmission of the sound from Dj studio output to listener's amplifier, will be controlled by HIC PRECISION IMPROVE service, whitch will recommend Dj, the best minimal setup parametrs for tex representation and compression algorythm to provide of the achieving the highest possible comfort of listening and dicrease to possible minimum possible damage of listener's hear. (This is our aims since year 2014).
 
-2. HiFiIntelligentClub - chose the side of the DJ. Therefore, first of all, we create instruments supporting the DJ.
+2. HiFiIntelligentClub - chose the side of the DJ. Therefore, first of all, we create instruments supporting the DJ. Than instruments for comfort listeners listening, than for comfort use by musicians needs, such as measure of the musician popularity, detects styles and stations witch could be useful for musician, and offer them to the musician label, by HiFiIntelligentClub.GoodCatJHelper. Next is Internet interpreteurs, whitch are posting the music into their social pages, using the HiFiIntelligentClub.GrantContentPosting, distribution support platform.
 
 ## DJ Tools:
 * 1. Support DJ: Statistics of bounces and interruptions in playing, divided by regions.
