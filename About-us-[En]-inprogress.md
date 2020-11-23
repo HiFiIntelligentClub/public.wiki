@@ -4,13 +4,14 @@
 2. HiFiIntelligentClub - chose the side of the DJ. Therefore, first of all, we create instruments supporting the DJ.
 
 ## DJ Tools:
-* 1.Support DJ: Statistics of bounces and interruptions in playing, divided by regions.
+* 1. Support DJ: Statistics of bounces and interruptions in playing, divided by regions.
 * 2. The like button sends a message to the radio station server.
 * 3. Connecting and disconnecting the player is accompanied by sending messages about the event that has occurred.
 
 ## Radio station tools:
 * 1.View the recommendations for tuning the radio station.
-* Listener Tools:
+
+## Listener Tools:
 * 1. Uninterrupted car player HiFiIntelligentClub.Player.
 * 2. Password-free registration to access additional system functionality.
 * 3. Determination of the names of the reproduced audio recordings, available only after registering access to the additional 
@@ -28,6 +29,7 @@
 * Sound quality consists of an objective and a subjective molety.
 
 * 1. Objective: The presence of a minimum amount of distortion of the reproduced material in relation to the reference material (Audio output from the DJ console).
+
 * 2. Subjective picture: Evaluation of the sound by a HiFiIntelligentClub specialist, according to the following parameters, comfortable volume, comfortable frequency saturation, comfortable combination of sounds, comfortable dynamic changes.
 Each point is rated as max50%, adding up the ICQR (ICQR) rating.
 
