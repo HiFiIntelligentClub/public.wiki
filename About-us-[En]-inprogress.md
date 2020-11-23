@@ -1,7 +1,10 @@
 HiFiIntelligentClub technologies. Public development plan.
 
 ## HiFiIntelligentClub
-1. **HiFiIntelligentClub** - is a project dedicated to achieving the highest possible presigion of audio transmission [Dj studio audio output -> Listener's amplifier] of the extracted from the dj studio audio output audio stream delivered to listeners amlifier, achieving the highest possible comfort of listening and provide tools (SOT) to lost maximum possible damage for the listener's health, while listening.
+1. **HiFiIntelligentClub** - is a project dedicated to achieving the highest possible presigion of audio transmission 
+FROM: [Dj studio audio output] 
+TO: [Listener's amplifier] 
+Transmission of the sound from Dj studio output to listener's amplifier, will be controlled by HIC PRECISION IMPROVE service, whitch will recommend Dj, the best minimal setup parametrs for tex representation and compression algorythm to provide of the achieving the highest possible comfort of listening and dicrease to possible minimum possible damage of listener's hear. (This is our aims since year 2014).
 
 2. HiFiIntelligentClub - chose the side of the DJ. Therefore, first of all, we create instruments supporting the DJ.
 
