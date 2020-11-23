@@ -1,7 +1,7 @@
 HiFiIntelligentClub technologies. Public development plan.
 
 ## HiFiIntelligentClub
-1. **HiFiIntelligentClub** is a project dedicated to achieving the highest possible presigion of audio transmission of the extracting from the dj studio audio output audio stream delivered to listeners amlifier, achieving the highest possible comfort of listening and  provide tools (SOT) to lost maximum possible damage for the listener's health, while listening.
+1. **HiFiIntelligentClub** - is a project dedicated to achieving the highest possible presigion of audio transmission of the extracted from the dj studio audio output audio stream delivered to listeners amlifier, achieving the highest possible comfort of listening and provide tools (SOT) to lost maximum possible damage for the listener's health, while listening.
 
 2. HiFiIntelligentClub - chose the side of the DJ. Therefore, first of all, we create instruments supporting the DJ.
 
