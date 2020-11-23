@@ -1,5 +1,7 @@
+HiFiIntelligentClub technologies. Public development plan.
+
 ## HiFiIntelligentClub
-1. HiFiIntelligentClub technologies. Public development plan. HiFiIntelligentClub is a project dedicated to achieving the highest possible fidelity of the audio stream and achieving the highest possible comfort and safety for the listener's health.
+1. **HiFiIntelligentClub** is a project dedicated to achieving the highest possible fidelity of the audio stream delivered to listeners amlifier and achieving the highest possible comfort of listening and maximum possible damage for the listener's health, while listening.
 
 2. HiFiIntelligentClub - chose the side of the DJ. Therefore, first of all, we create instruments supporting the DJ.
 
