@@ -8,7 +8,7 @@ Transmission of the sound from Dj studio output to listener's amplifier, will be
 
 2. HiFiIntelligentClub - chose the side of the DJ. Therefore, first of all, we create instruments supporting the DJ. Than instruments for comfort listeners listening, than for comfort use by musicians needs, such as measure of the musician popularity, detects styles and stations witch could be useful for musician, and offer them to the musician label, by HiFiIntelligentClub.GoodCatJHelper. Next is Internet interpreteurs, whitch are posting the music into their social pages, using the HiFiIntelligentClub.GrantContentPosting, distribution support platform.
 
-3. Design of HiFiIntelligentClub will be made in the form of a spartan minimalistic interface, we called "Spartakiada 2023".
+3. Design of HiFiIntelligentClub will be made in the form of a spartan minimalistic interface, we called "Spartakiada-Olimpics 2023".
 
 ## DJ Tools:
 * 1. Support DJ: Statistics of bounces and interruptions in playing, divided by regions.
