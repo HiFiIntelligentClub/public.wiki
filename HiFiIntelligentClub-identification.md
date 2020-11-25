@@ -1,0 +1,1 @@
+We are sending our identify to any radiostation you listen on HiFiIntelligentClub. You could find word HiFiIntelligentClub in your audioproxy log file. If you'll find it, all is good. Have a good day.
