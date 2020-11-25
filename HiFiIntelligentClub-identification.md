@@ -1,1 +1,1 @@
-We are sending our identify to any radiostation you listen on HiFiIntelligentClub. You could find word HiFiIntelligentClub in your audioproxy log file. If you'll find it, all is good. Have a good day.
+We are sending our identify to any radiostation you listen on HiFiIntelligentClub. You could find the word HiFiIntelligentClub in your audioproxy's log file. If you'll find it, all is good and I'm happy. Have a good day. Have a good day.
