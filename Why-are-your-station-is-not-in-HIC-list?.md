@@ -6,4 +6,4 @@ Every error we find, will be available in **HIC station errors list** or in priv
 
 **Am I Care or Don't care, you think?** - we will suggest it manually for the first time. No algorythm to solve it automatically we have today.
 
-In any case we have email for any questions: **assminog@gmail.com** (for KGB paranics and everyone who don't have ansver from yandex mail box. Yes this could happens) **tubmulur@yandex.ru**(My favorite mail box). You can send email to the both mailboxes in a same time or as a copy or as a carbon copy, This style of delivery in hardcarma times are welcome.
+In any case we have email for any questions: **assminog@gmail.com** (for KGB paranics and everyone who don't have ansver from yandex mail box. Yes this could happens) **tubmulur@yandex.ru**(My favorite mail box). You can send email to the both mailboxes in a same time or as a copy or as a carbon copy, This style of delivery in hardcarma times are welcome. I think - the best idea is to send for delivery without any restraint or incommodity or cumber. Yeah. Google translate is very good.
