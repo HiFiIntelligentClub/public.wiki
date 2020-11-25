@@ -1,4 +1,4 @@
-World radio dispersion: We understand, that stations could be unavailable in different places of the world, by any reason. We are performing main **availability tests from Russia, Saint-Petersburg**, but if listener couldn't listen station from his location, this **situation is written into our log**. This could low down** the rating of station**, or **disable the station place** in HIC list at all.
+World radio dispersion: We understand, that stations could be unavailable in different places of the world, by any reason. We are performing main **availability tests from Russia, Saint-Petersburg**, but if listener couldn't listen station from his location, this **situation is written into our log**. This could low down ** the avaliability rating of station**, **low down the place of station** in HIC list or **disable the station place** in HIC list at all.
 
 **We are trying to find a contacts of stations**, and send them availability reports in private. But. **if we couldn't**, everyone, who don't care could find the reason why they are not in HIC list **in public errors and reasonWhy list at ClouRepublic.Ru**
 
